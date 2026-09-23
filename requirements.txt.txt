@@ -1,0 +1,26 @@
+# =============================================================
+# DemandIQ: AI-Powered Demand Forecasting & Business Analytics
+# Author  : Khushboo Tiwari
+# Program : IBM SkillsBuild Data Analytics with AI Academic Internship
+#           (BharatCares in association with AICTE)
+#
+# Install everything with:
+#     pip install -r requirements.txt
+# Python 3.9 or higher is recommended.
+# =============================================================
+
+# --- Data handling ---
+pandas>=1.5.0          # data cleaning, time-series aggregation, RFM analysis
+numpy>=1.23.0          # numerical operations, log transforms
+openpyxl>=3.0.10       # required by pandas to read 'Online Retail.xlsx'
+
+# --- Visualization ---
+matplotlib>=3.6.0      # charts and plots
+seaborn>=0.12.0        # statistical visualizations
+
+# --- Machine learning ---
+scikit-learn>=1.1.0    # Ridge, Random Forest, Gradient Boosting, K-Means, metrics, TimeSeriesSplit
+
+# --- Notebook environment (to open and run KhushbooTiwari_DemandIQ.ipynb) ---
+notebook>=6.5.0
+ipykernel>=6.0.0
